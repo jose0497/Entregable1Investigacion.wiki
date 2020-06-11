@@ -69,4 +69,4 @@ Por otra parte, si presionamos la opción de "Ver Archivos Subidos", se nos most
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/6C.png)
 
 
-
+Cabe destacar que nuestra implementación se ejecutó con localhost, pero si se desea implementar en distintas máquinas debemos indicar la IP. Podemos utilizar la ventana de comandos para verificar la IP. Si utilizamos Windows podemos ver la IP mediante el comando "ipconfig".
