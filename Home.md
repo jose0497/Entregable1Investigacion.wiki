@@ -58,6 +58,8 @@ En esta pantalla anterior debemos indicar el nombre de usuario y contraseña par
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/4C.png)
 
+En esta pantalla anterior podemos elegir si subimos un archivo al servidor o si vemos los archivos que ya hemos subido. Si elegimos "Subir archivo" nos muestra la siguiente pantalla:
+
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/5C.png)
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/6C.png)
