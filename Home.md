@@ -42,7 +42,7 @@ Nuestro proyecto FilesRepoJ&L está diseñado para usuarios que requieren almace
 
 ## Detalles del funcionamiento de la aplicación.
 
-Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor especificamente la clase "Server" la cual nos despliega la siguiente pantalla:
+Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor especificamente la clase "Server" el  cual nos despliega la siguiente pantalla:
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/1.png)
 
