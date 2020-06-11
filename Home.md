@@ -46,7 +46,7 @@ Lo primero que se debe realizar para el funcionamiento de la aplicación es ejec
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/1.png)
 
-Debemos agregar los clientes a los que le daremos almacenamiento en nuestro servidor. Por lo tanto, presionamos "Crear usuario". La misma nos despliega otra pantalla en la que registramos el cliente y seleccionamos la carpeta en donde se almacenarán los archivos de ese cliente en específico. Podemos registrar los clientes que queramos. 
+Debemos agregar los clientes a los que le daremos almacenamiento en nuestro servidor. Por lo tanto, presionamos "Crear usuario". La misma nos despliega otra pantalla en la que registramos el cliente y seleccionamos la carpeta en donde se almacenarán los archivos de ese cliente en específico, una vez seleccionada la carpeta, el nombre y contraseña, podemos presionar el botón de registrar, para guardarlos datos. Podemos registrar los clientes que queramos. 
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/2.png)
 
