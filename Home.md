@@ -8,37 +8,37 @@ Nuestro proyecto FilesRepoJ&L está diseñado para usuarios que requieren almace
 
 **-Descripción:** como usuario quiero poder almacenar archivos de manera remota para mantenerlos en un lugar más seguro.
 
-**------------------------------------------------------------------------------------------------------------------**
+**------------------------------------------------------------------------------------------------------**
 
 **-Título:** Alojamientos de archivos.
 
 **-Descripción:** como usuario quiero poder almacenar archivos de manera remota para no cargar la memoria de mi máquina de manera excesiva.
 
-**------------------------------------------------------------------------------------------------------------------**
+**-----------------------------------------------------------------------------------------------------**
 
 **-Título:** Recuperación de archivos.
 
 **-Descripción:** como usuario quiero poder recuperar archivos de un servidor remoto para poder visualizarlos y manipularlos.
 
-**------------------------------------------------------------------------------------------------------------------**
+**------------------------------------------------------------------------------------------------------**
 
 **-Título:** Vistas de archivos.
 
 **-Descripción:** como usuario quiero poder visualizar mis archivos alojados en el servidor remoto para un control y verificación de los archivos existentes.
 
-**------------------------------------------------------------------------------------------------------------------**
+**------------------------------------------------------------------------------------------------------**
 
 **-Título:** Seguridad de archivos.
 
 **-Descripción:** como usuario quiero poder tener la confianza de que mis archivos están en un lugar seguro poder accesarlos en cualquier momento sin ningún problema.
 
-**------------------------------------------------------------------------------------------------------------------**
+**------------------------------------------------------------------------------------------------------**
 
 **-Título:** Disponibilidad.
 
 **-Descripción:** como usuario quiero poder accesar a mis archivos en cualquier momento sin ninguna distracción para utilizarlos exactamente en el momento que los necesito.
 
-**------------------------------------------------------------------------------------------------------------------**
+**--------------------------------------------------------------------------------------------------------**
 
 
 
