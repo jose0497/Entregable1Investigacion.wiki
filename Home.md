@@ -41,11 +41,26 @@ Nuestro proyecto FilesRepoJ&L está diseñado para usuarios que requieren almace
 **--------------------------------------------------------------------------------------------------------**
 
 ## Detalles del funcionamiento de la aplicación.
+
+Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor especificamente la clase "Server" la cual nos despliega la siguiente pantalla:
+
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/1.png)
+
+Debemos agregar los clientes a los que le daremos almacenamiento en nuestro servidor. Por lo tanto, presionamos "Crear usuario". La misma nos despliega otra pantalla en la que registramos el cliente y seleccionamos la carpeta en donde se almacenarán los archivos de ese cliente en específico. Podemos registrar los clientes que queramos. 
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/2.png)
 
+En el lado del Cliente, debemos ejecutar la clase "Client" la cual nos despliega la siguiente pantalla:
+
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/3C.png)
+
+En esta pantalla anterior debemos indicar el nombre de usuario y contraseña para validar si existe ese usuario en el servidor. Si existe se muestra la siguiente pantalla:
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/4C.png)
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/5C.png)
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/6C.png)
 
 
 
