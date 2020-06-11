@@ -62,6 +62,8 @@ En esta pantalla anterior podemos elegir si subimos un archivo al servidor o si 
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/5C.png)
 
+En esta pantalla elegimos el archivo que queremos subir al servidor y presionamos el botón "Subir" para que ese archivo viaje al servidor y se aloje en nuestra carpeta.
+
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/6C.png)
 
 
