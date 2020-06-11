@@ -41,6 +41,9 @@ Nuestro proyecto FilesRepoJ&L está diseñado para usuarios que requieren almace
 **--------------------------------------------------------------------------------------------------------**
 
 ## Detalles del funcionamiento de la aplicación.
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/1.png)
+
+![](https://github.com/jose0497/Entregable1Investigacion/blob/master/2.png)
 
 
 
