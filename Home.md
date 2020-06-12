@@ -46,9 +46,9 @@ Lo primero que se debe realizar para el funcionamiento de la aplicación es ejec
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/8C.png)
 
-Debemos indicar la ip de nuestro servidor. Podemos utilizar la ventana de comandos para verificar la IP. Si utilizamos Windows podemos ver la IP mediante el comando "ipconfig".
+Debemos indicar la ip de nuestro servidor, o bien si deseamos correrlo de manera local ya sea para pruebas o algún otro uso local ingresamos la palabra "localhost". Podemos utilizar la ventana de comandos para verificar la IP. Si utilizamos Windows podemos ver la IP mediante el comando "ipconfig".
 
-Al confirmar la IP se muestra la pantalla siguiente:
+Al confirmar el medio de comunicación se muestra la pantalla siguiente:
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/1.png)
 
